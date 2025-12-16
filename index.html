@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flipkart - Product Listing + Reviews</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="logo">
+        <span class="logo-icon">🛒</span>
+        <span class="logo-text">Flipkart <span>Clone</span></span>
+      </div>
+
+      <div class="search-wrapper">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search for products, brands and more"
+        />
+        <button class="search-btn">Search</button>
+      </div>
+
+      <div class="nav-actions">
+        <button class="nav-btn">Login</button>
+        <button class="nav-btn nav-btn-outline">Cart</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Top Banner -->
+  <section class="hero-banner">
+    <div class="hero-content">
+      <h1>Big Deals, Better Choices</h1>
+      <p>Browse products, read reviews, and experience an elegant Flipkart-style interface.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Sidebar Categories -->
+    <aside class="sidebar">
+      <h3>Categories</h3>
+      <ul id="categoryList" class="category-list">
+        <li class="active" data-category="all">All</li>
+        <li data-category="Mobiles">Mobiles</li>
+        <li data-category="Laptops">Laptops</li>
+        <li data-category="Appliances">Appliances</li>
+      </ul>
+
+      <div class="sidebar-tip">
+        <p><strong>Tip:</strong> Click a product card to view details and reviews.</p>
+      </div>
+    </aside>
+
+    <!-- Product List -->
+    <section class="product-section">
+      <div class="section-header">
+        <h2>Products</h2>
+        <span class="section-subtitle">Select a product to view details & reviews</span>
+      </div>
+      <div id="productList" class="product-grid"></div>
+    </section>
+
+    <!-- Product Details + Reviews -->
+    <section class="details-section">
+      <div id="productDetails" class="card details-card">
+        <div class="empty-state">
+          <h3>No product selected</h3>
+          <p>Choose a product from the list to see its specifications and reviews.</p>
+        </div>
+      </div>
+
+      <div id="reviewsSection" class="card reviews-card hidden">
+        <div class="section-header compact">
+          <h3>Reviews</h3>
+          <span class="section-subtitle">See what others are saying</span>
+        </div>
+
+        <div id="reviewsList" class="reviews-list"></div>
+
+        <div class="divider"></div>
+
+        <h4>Add a Review</h4>
+        <form id="reviewForm">
+          <div class="form-row">
+            <input type="text" id="reviewUser" placeholder="Your name" required />
+            <select id="reviewRating" required>
+              <option value="">Rating</option>
+              <option value="1">1 ★</option>
+              <option value="2">2 ★★</option>
+              <option value="3">3 ★★★</option>
+              <option value="4">4 ★★★★</option>
+              <option value="5">5 ★★★★★</option>
+            </select>
+          </div>
+          <textarea id="reviewComment" placeholder="Write your review" required></textarea>
+          <button type="submit" class="primary-btn">Submit Review</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Flipkart Clone UI • Made for learning & assignments</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
